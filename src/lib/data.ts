@@ -262,7 +262,7 @@ Model terbaik (SVM/LinearSVC, threshold optimal -0.040) mencapai F1-Macro 0.8924
 Mengevaluasi sistem menggunakan Blackbox Testing dan System Usability Scale (SUS) dengan 30 responden, mencapai skor SUS rata-rata 73,42 (kategori good usability).`,
       tags: ["Laravel", "MySQL", "AES Encryption", "PHP"],
       link: "#",
-      github: "https://github.com/adindahpsr/tautin-laravel",
+      github: "https://github.com/adindahpsr/tautin",
       featured: false,
       future: false,
       keyFeatures: [
